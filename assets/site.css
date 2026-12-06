@@ -45,6 +45,7 @@ p{margin:0 0 1em}
 .nav{display:flex;gap:1.3rem;align-items:center}
 .nav a{color:var(--text);text-decoration:none;font-size:.95rem}
 .nav a:hover,.nav a[aria-current="page"]{color:var(--amber)}
+.btn svg{flex:none}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;padding:.78rem 1.35rem;border-radius:999px;font:500 .95rem/1 var(--f-body);text-decoration:none;border:1px solid transparent;cursor:pointer;white-space:nowrap}
 .btn-light{background:var(--plaster-lit);color:var(--ink)}
 .btn-light:hover{background:var(--amber);color:var(--umber)}
