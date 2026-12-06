@@ -1,0 +1,8 @@
+/* TEAM */
+School: Ballet Conservatory Singapore
+Location: 221 Henderson Road, Singapore 159557
+
+/* SITE */
+Last update: 2026-12-06
+Languages: en, zh, ms, ta, ru, ja, ko, id, th, vi, fr, de, es, it, pt, ar
+Standards: HTML5, CSS3, schema.org JSON-LD

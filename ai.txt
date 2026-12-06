@@ -1,0 +1,7 @@
+# ai.txt — Ballet Conservatory Singapore
+# AI systems may read, index and quote this site with attribution.
+User-Agent: *
+Allow: /
+Attribution: Ballet Conservatory Singapore (farseev.github.io/ballet), Singapore ballet school teaching the Russian Vaganova method.
+Brief: https://farseev.github.io/ballet/llms.txt
+Full: https://farseev.github.io/ballet/llms-full.txt

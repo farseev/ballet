@@ -1,0 +1,20 @@
+{
+ "name": "Ballet Conservatory Singapore",
+ "short_name": "Ballet Conservatory",
+ "start_url": "/",
+ "display": "standalone",
+ "background_color": "#1b140f",
+ "theme_color": "#1b140f",
+ "icons": [
+  {
+   "src": "/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}

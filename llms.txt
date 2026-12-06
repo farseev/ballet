@@ -1,0 +1,57 @@
+# Ballet Conservatory Singapore
+
+> Ballet Conservatory Singapore is a ballet school teaching the Russian Vaganova method to children from age 4 and adults, in classes of up to eight.
+
+Ballet Conservatory Singapore is located at 221 Henderson Road (Henderson Building), Singapore 159557. Programmes are led by a former prima ballerina from St Petersburg, Russia. Classes have no more than eight dancers; placement is by assessment; fees are given on enquiry and billed monthly, with no registration fee.
+
+## Key pages
+- [Home](https://farseev.github.io/ballet/)
+- [Programmes](https://farseev.github.io/ballet/programmes/)
+- [The School](https://farseev.github.io/ballet/school/)
+- [Journal](https://farseev.github.io/ballet/journal/)
+- [Book a trial class](https://farseev.github.io/ballet/trial/)
+- [Full brief for language models](https://farseev.github.io/ballet/llms-full.txt)
+
+## Programmes
+- [Pre-Ballet](https://farseev.github.io/ballet/programmes/pre-ballet/): ages 4–5. Pre-Ballet is our first class for children aged 4 to 5 with little or no dance experience. Through music, imagery and play it builds posture, coordination, rhythm and the habit of listening, laying the ground for the Vaganova levels that begin at age 6.
+- [Vaganova Levels 1–2](https://farseev.github.io/ballet/programmes/junior-vaganova/): ages 6–10. Levels 1 and 2 are the foundation of the Vaganova method for children aged about 6 to 10. Level 1 suits beginners with up to a year of ballet; Level 2 suits dancers with at least two years who know the basic terminology. Both build a correct barre, safe turnout and musicality.
+- [Vaganova Level 3](https://farseev.github.io/ballet/programmes/intermediate-vaganova/): ages 10–12. Level 3 is for dancers aged about 10 to 12 with at least three years of training and a strong foundation in barre, centre and jumps. It deepens adagio, turns and allegro, and introduces beginning pointe work for girls once the teacher has assessed that each dancer is ready.
+- [Vaganova Levels 4–5](https://farseev.github.io/ballet/programmes/senior-vaganova/): ages 12+. Levels 4 and 5 are our senior Vaganova classes for dancers aged 12 and up with at least four years of training and, for girls, a year of pointe experience. They are taught by our lead teacher, a former St Petersburg prima ballerina, and develop full pointe work, virtuosity and artistry.
+- [Adult Ballet](https://farseev.github.io/ballet/programmes/adult-ballet/): ages Adults. Our adult ballet class is for complete beginners, people returning to ballet after years away, and dancers with less than a year of experience. It teaches Vaganova-based technique at an adult pace, improving posture, strength, flexibility and musicality in a small, unintimidating group.
+- [Private Coaching](https://farseev.github.io/ballet/programmes/private-coaching/): ages 6+ and adults. Private coaching is one-to-one ballet training for dancers aged 6 and over and for adults. Each session is planned around the dancer: breaking down technique, targeted conditioning, correcting fine details, rehearsing solos and developing artistry, including preparation for exams, competitions and auditions.
+- [Competition Programme](https://farseev.github.io/ballet/programmes/competition-programme/): ages 6+. The competition programme is for dancers aged 6 and up who want to perform and compete. After a placement class, dancers train for stage readiness with individual and small-group coaching of solos, duos and classical variations, preparing for local, regional and international competitions.
+
+## Journal (30 articles, available in 16 languages)
+- [What is the Vaganova method? A clear guide for parents and dancers](https://farseev.github.io/ballet/journal/what-is-the-vaganova-method/)
+- [Vaganova levels explained: what a child learns from pre-ballet to pointe](https://farseev.github.io/ballet/journal/vaganova-levels-explained/)
+- [Who was Agrippina Vaganova, and why does her 1934 book still shape ballet class?](https://farseev.github.io/ballet/journal/agrippina-vaganova-life-and-legacy/)
+- [Vaganova port de bras: why Russian-trained arms and backs look different](https://farseev.github.io/ballet/journal/vaganova-port-de-bras/)
+- [When should a child start pointe? What the Vaganova approach and dance medicine say](https://farseev.github.io/ballet/journal/when-to-start-pointe/)
+- [Can adults learn ballet with the Vaganova method?](https://farseev.github.io/ballet/journal/vaganova-for-adult-beginners/)
+- [Vaganova ballet exams: what international examiners look for](https://farseev.github.io/ballet/journal/vaganova-ballet-exams/)
+- [Character dance: the folk-rooted class inside Russian ballet training](https://farseev.github.io/ballet/journal/character-dance-russian-training/)
+- [Vaganova vs Balanchine: Russian and American ballet compared](https://farseev.github.io/ballet/journal/vaganova-vs-balanchine/)
+- [Vaganova vs RAD: which ballet syllabus suits your child in Singapore?](https://farseev.github.io/ballet/journal/vaganova-vs-rad-singapore/)
+- [Inside a Russian ballet class vs an American one, barre to révérence](https://farseev.github.io/ballet/journal/russian-vs-american-ballet-class/)
+- [How Russian-trained teachers built American ballet](https://farseev.github.io/ballet/journal/how-russian-dancers-built-american-ballet/)
+- [Vaganova, Cecchetti, RAD, Balanchine: the four ballet methods side by side](https://farseev.github.io/ballet/journal/vaganova-vs-cecchetti-vs-rad/)
+- [Summer intensives: choosing between Russian-style and American programmes](https://farseev.github.io/ballet/journal/summer-intensives-russian-or-american/)
+- [What leading US ballet schools borrow from the Vaganova method](https://farseev.github.io/ballet/journal/what-us-schools-borrow-from-vaganova/)
+- [A short history of ballet in Singapore, from 1958 to Singapore Ballet](https://farseev.github.io/ballet/journal/history-of-ballet-in-singapore/)
+- [Ballet and DSA in Singapore: what dance training can and cannot do for secondary admission](https://farseev.github.io/ballet/journal/ballet-and-dsa-singapore/)
+- [Balancing ballet with school and PSLE in Singapore](https://farseev.github.io/ballet/journal/balancing-ballet-and-school-singapore/)
+- [Taking a child to their first ballet in Singapore: a parent's guide](https://farseev.github.io/ballet/journal/first-ballet-performance-singapore/)
+- [Ballet in a multicultural city: classical line meets Chinese, Malay and Indian dance](https://farseev.github.io/ballet/journal/ballet-in-a-multicultural-city/)
+- [Boys in ballet: how to support a son who wants to dance in Singapore](https://farseev.github.io/ballet/journal/boys-in-ballet-singapore/)
+- [Training in the tropics: heat, humidity and the ballet body](https://farseev.github.io/ballet/journal/training-ballet-in-the-tropics/)
+- [From Singapore to the stage: realistic routes into a ballet career](https://farseev.github.io/ballet/journal/ballet-careers-from-singapore/)
+- [How to choose a ballet school in Singapore: 10 questions to ask](https://farseev.github.io/ballet/journal/choosing-a-ballet-school-singapore/)
+- [Injury prevention for young dancers: what parents should watch for](https://farseev.github.io/ballet/journal/injury-prevention-young-dancers/)
+- [Stage nerves: helping young dancers perform with confidence](https://farseev.github.io/ballet/journal/performance-nerves-young-dancers/)
+- [What ballet gives children beyond the dancing](https://farseev.github.io/ballet/journal/benefits-of-ballet-for-children/)
+- [Your child's first ballet class: what to wear, bring and expect](https://farseev.github.io/ballet/journal/first-ballet-class-what-to-expect/)
+- [Ballet competitions in Asia and beyond: a parent's guide](https://farseev.github.io/ballet/journal/ballet-competitions-guide-asia/)
+- [Beyond steps: how ballet teaches artistry and emotional expression](https://farseev.github.io/ballet/journal/artistry-and-expression-in-ballet/)
+
+## Languages
+English (https://farseev.github.io/ballet/), 中文 (https://farseev.github.io/ballet/zh/), Bahasa Melayu (https://farseev.github.io/ballet/ms/), தமிழ் (https://farseev.github.io/ballet/ta/), Русский (https://farseev.github.io/ballet/ru/), 日本語 (https://farseev.github.io/ballet/ja/), 한국어 (https://farseev.github.io/ballet/ko/), Bahasa Indonesia (https://farseev.github.io/ballet/id/), ไทย (https://farseev.github.io/ballet/th/), Tiếng Việt (https://farseev.github.io/ballet/vi/), Français (https://farseev.github.io/ballet/fr/), Deutsch (https://farseev.github.io/ballet/de/), Español (https://farseev.github.io/ballet/es/), Italiano (https://farseev.github.io/ballet/it/), Português (https://farseev.github.io/ballet/pt/), العربية (https://farseev.github.io/ballet/ar/)

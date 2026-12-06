@@ -1,0 +1,4 @@
+Contact: https://farseev.github.io/ballet/trial/
+Expires: 2027-12-06T00:00:00.000Z
+Preferred-Languages: en
+Canonical: https://farseev.github.io/ballet/.well-known/security.txt
